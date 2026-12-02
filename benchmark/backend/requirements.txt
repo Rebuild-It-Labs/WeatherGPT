@@ -1,0 +1,17 @@
+# Backend benchmark dependencies.
+#
+# The three scripts run with the Python standard library only (mock mode and
+# live HTTP load). The packages below add optional capabilities.
+
+# Optional: run test_load_throughput.py as a Locust locustfile (web UI, distributed load)
+locust>=2.20
+
+# Recommended: server RSS sampling in test_concurrency_limits.py (--server-pid)
+psutil>=5.9
+
+# Optional: pytest entry points (`pytest backend/`) and micro-benchmarks in test_db_query_perf.py
+pytest>=7.4
+pytest-benchmark>=4.0
+
+# Optional: benchmark a real PostgreSQL server (--db-url postgresql://...)
+psycopg[binary]>=3.1

@@ -1,0 +1,31 @@
+# LLM fine-tune benchmark dependencies.
+#
+# MOCK MODE NEEDS NOTHING: all three scripts run with the Python standard library only
+# (`--mock`, or automatically when no model server is reachable).
+# Install the groups below depending on how you serve / evaluate your model.
+
+# --- Stricter JSON-schema validation (test_structured_output.py) ---
+jsonschema>=4.20
+
+# --- Reference metric implementations (optional cross-checks for test_task_accuracy.py) ---
+rouge-score>=0.1.2
+sacrebleu>=2.4
+datasets>=2.18
+
+# --- GPU monitoring ---
+psutil>=5.9
+nvidia-ml-py>=12.535
+
+# --- In-process Hugging Face inference (--backend hf) ---
+# Install a CUDA-matching build of torch first: https://pytorch.org/get-started/locally/
+torch>=2.2
+transformers>=4.44
+accelerate>=0.30
+# peft>=0.11            # only if your checkpoint is a LoRA adapter
+
+# --- Serving the model for --backend openai (run separately, Linux + NVIDIA GPU) ---
+# vllm>=0.6             # then: vllm serve <model> --port 8000
+# Alternatives: text-generation-inference, llama.cpp server, Ollama (all OpenAI-compatible).
+
+# --- Tests ---
+pytest>=7.4

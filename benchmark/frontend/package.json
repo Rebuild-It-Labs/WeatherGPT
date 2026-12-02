@@ -1,0 +1,26 @@
+{
+  "name": "benchmark-frontend",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Frontend benchmarks: Core Web Vitals, rendering stress and API-client latency (Playwright + optional Lighthouse)",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "install:browsers": "npx playwright install chromium",
+    "demo": "node demo_site.js 3000",
+    "vitals": "node test_core_web_vitals.js",
+    "stress": "node test_rendering_stress.js",
+    "api": "node test_api_client_latency.js",
+    "mock": "node test_core_web_vitals.js --mock --tti-quiet-ms 1000 && node test_rendering_stress.js --mock && node test_api_client_latency.js --mock",
+    "test": "node test_core_web_vitals.js && node test_rendering_stress.js && node test_api_client_latency.js",
+    "report": "python ../shared/report_generator.py --domain frontend"
+  },
+  "dependencies": {
+    "playwright": "^1.48.0"
+  },
+  "optionalDependencies": {
+    "lighthouse": "^12.2.0"
+  }
+}
