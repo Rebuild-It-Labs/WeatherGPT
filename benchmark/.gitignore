@@ -1,0 +1,22 @@
+# Local config & secrets
+.env
+
+# Python environments & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Node / Playwright
+node_modules/
+
+# Generated benchmark outputs (keep results/.gitkeep)
+results/*
+!results/.gitkeep
+
+# Generated WAV fixtures
+voice_multi_agent/sample_audio/*.wav
+voice_multi_agent/sample_audio/manifest.json
+
+docs/

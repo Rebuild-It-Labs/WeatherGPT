@@ -1,0 +1,22 @@
+# Voice multi-agent benchmark dependencies.
+#
+# MOCK MODE NEEDS NOTHING: all scripts run with the Python standard library only.
+# Install what you need for live testing:
+
+# Required for LIVE mode (WebSocket voice systems)
+websockets>=12.0
+
+# Faster / more standard WER computation (a built-in Levenshtein WER is used if missing)
+jiwer>=3.0
+
+# Audio I/O + numeric helpers (optional; the built-in WAV helpers use only the stdlib)
+numpy>=1.26
+soundfile>=0.12
+
+# Optional: WebRTC transports (only if your system is WebRTC rather than WebSocket)
+# aiortc>=1.9
+
+# Optional: intelligible test speech for sample_audio/generate_samples.py
+# pyttsx3>=2.90           # or install `espeak-ng` / `piper` system-wide, see sample_audio/README.md
+
+pytest>=7.4

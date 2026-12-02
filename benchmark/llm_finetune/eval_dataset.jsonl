@@ -1,0 +1,25 @@
+{"prompt": "Answer briefly from WeatherGPT records: What is the forecast maximum temperature in Hyderabad tomorrow if tmax is 31 degC?", "expected_output": "31 degC", "domain_tag": "forecast"}
+{"prompt": "Answer briefly from WeatherGPT records: Will it rain in Chennai today if pop is 70% and rainfall is 12 mm?", "expected_output": "Yes, 70% chance of rain with 12 mm expected.", "domain_tag": "forecast"}
+{"prompt": "Answer briefly from WeatherGPT records: What is the minimum temperature in Delhi tonight if tmin is 14 degC?", "expected_output": "14 degC", "domain_tag": "forecast"}
+{"prompt": "Answer briefly from WeatherGPT records: What is the wind speed in Mumbai tomorrow if wind_speed is 22 km/h?", "expected_output": "22 km/h", "domain_tag": "forecast"}
+{"prompt": "Answer briefly from WeatherGPT records: What is the humidity in Kolkata today if humidity is 82%?", "expected_output": "82%", "domain_tag": "forecast"}
+{"prompt": "Answer briefly from WeatherGPT records: Is there any forecast data for Warangal if the retrieved record is null?", "expected_output": "Data is currently unavailable for Warangal.", "domain_tag": "forecast"}
+{"prompt": "Answer briefly from WeatherGPT records: What is the 5-day rain outlook for Bengaluru if day 3 pop is 60%?", "expected_output": "60% chance of rain on day 3.", "domain_tag": "forecast"}
+{"prompt": "Answer briefly from IMD warnings: Is there a heatwave alert in Hyderabad if severity is Orange and valid_to is 2026-05-15T18:00Z?", "expected_output": "Yes, an Orange heatwave alert is active until 2026-05-15T18:00Z.", "domain_tag": "alert"}
+{"prompt": "Answer briefly from IMD warnings: What colour-coded warning is active for Visakhapatnam if hazard is Cyclone and severity is Red?", "expected_output": "Red warning for Cyclone.", "domain_tag": "alert"}
+{"prompt": "Answer briefly from IMD warnings: Are there any active alerts for Bengaluru if the alerts list is empty?", "expected_output": "No active warnings for Bengaluru.", "domain_tag": "alert"}
+{"prompt": "Answer briefly from IMD warnings: What does an active Yellow thunderstorm warning in Chennai advise?", "expected_output": "Be updated; a Yellow thunderstorm warning is active for Chennai.", "domain_tag": "alert"}
+{"prompt": "Answer briefly from IMD warnings: Which districts have a heavy rain alert if IMD lists Mumbai and Thane under Orange?", "expected_output": "Mumbai and Thane have an Orange heavy rain alert.", "domain_tag": "alert"}
+{"prompt": "Answer briefly from IMD warnings: Is a heatwave alert stale if retrieved_at is 2026-05-10 and valid_to expired yesterday?", "expected_output": "The alert data is stale and expired.", "domain_tag": "alert"}
+{"prompt": "Answer briefly from IMD climate normals: What is the normal October rainfall in Visakhapatnam if normal_rain_mm is 261 mm?", "expected_output": "261 mm", "domain_tag": "climate"}
+{"prompt": "Answer briefly from IMD climate normals: What is the normal May maximum temperature in Hyderabad if normal_tmax is 39.2 degC?", "expected_output": "39.2 degC", "domain_tag": "climate"}
+{"prompt": "Answer briefly from IMD climate normals: What is the normal July rainfall in Mumbai if normal_rain_mm is 840 mm?", "expected_output": "840 mm", "domain_tag": "climate"}
+{"prompt": "Answer briefly from IMD climate normals: What is the normal January minimum temperature in Delhi if normal_tmin is 7.5 degC?", "expected_output": "7.5 degC", "domain_tag": "climate"}
+{"prompt": "Answer briefly from IMD climate normals: What is the normal November rainfall in Chennai if normal_rain_mm is 350 mm?", "expected_output": "350 mm", "domain_tag": "climate"}
+{"prompt": "Answer briefly from IMD climate normals: What is the normal August rainfall in Bengaluru if normal_rain_mm is 147 mm?", "expected_output": "147 mm", "domain_tag": "climate"}
+{"prompt": "Explain what an IMD Yellow alert means according to official bulletins.", "expected_output": "Be updated; weather conditions could worsen and require monitoring.", "domain_tag": "explain"}
+{"prompt": "Explain what an IMD Orange alert means according to official bulletins.", "expected_output": "Be prepared; severe weather is expected that may disrupt daily life.", "domain_tag": "explain"}
+{"prompt": "Explain what an IMD Red alert means according to official bulletins.", "expected_output": "Take action; extreme weather poses significant risk to life and property.", "domain_tag": "explain"}
+{"prompt": "Explain what a weather nowcast is in IMD terminology.", "expected_output": "A short-term forecast for the next few hours covering severe local weather.", "domain_tag": "explain"}
+{"prompt": "Explain what a heatwave threshold means for plains stations in India.", "expected_output": "Maximum temperature reaches at least 40 degC with significant departure from normal.", "domain_tag": "explain"}
+{"prompt": "Explain why WeatherGPT displays source and issued_time_utc with every answer.", "expected_output": "To ensure provenance, transparency, and let users verify data freshness.", "domain_tag": "explain"}
