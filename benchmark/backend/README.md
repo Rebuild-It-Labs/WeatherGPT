@@ -1,6 +1,6 @@
 # Backend benchmarks
 
-Load, database and resilience benchmarks for a REST API.
+Load, database and resilience benchmarks for a REST API
 
 | Script | What it tests |
 |---|---|

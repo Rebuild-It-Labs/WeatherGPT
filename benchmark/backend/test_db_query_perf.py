@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Database read/write, connection-pool and query-execution benchmark.
+Database read/write, connection-pool and query-execution benchmark
 
 Phases (each reports p50/p95/p99 latency and QPS):
   1. point_read   - SELECT by primary key

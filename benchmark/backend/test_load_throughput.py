@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Backend load / throughput benchmark.
+Backend load / throughput benchmark
 
 Measures requests-per-second (RPS), p50/p95/p99 latency, HTTP status breakdown
 and error rate against a REST API under configurable concurrency.

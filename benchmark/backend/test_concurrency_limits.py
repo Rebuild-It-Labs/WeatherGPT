@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Backend stress test for rate limiting, payload validation and memory leaks.
+Backend stress test for rate limiting, payload validation and memory leaks
 
 Phase 1 - rate limiting:  burst of requests; expects HTTP 429 (ideally with a Retry-After header).
 Phase 2 - payload validation:  malformed / oversized / wrongly typed bodies must be rejected with a 4xx,
